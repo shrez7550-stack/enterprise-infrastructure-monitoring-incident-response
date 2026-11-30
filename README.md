@@ -1,6 +1,5 @@
 # Enterprise Infrastructure Integration, Monitoring & Automated Incident Response System
 
-[![Target Role](https://img.shields.io/badge/Target%20Role-JTP%20System%20Engineer%20(Japan%20₹24%20LPA)-0284c7.svg?style=for-the-badge)](https://jtp.co.jp/)
 [![AWS Region](https://img.shields.io/badge/AWS%20Region-ap--northeast--1%20(Tokyo)-ff9900.svg?style=for-the-badge&logo=amazon-aws)](https://aws.amazon.com/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.110+-009688.svg?style=for-the-badge&logo=fastapi)](https://fastapi.tiangolo.com/)
 [![Next.js](https://img.shields.io/badge/Next.js-14.2-black.svg?style=for-the-badge&logo=next.js)](https://nextjs.org/)
@@ -9,13 +8,19 @@
 
 ---
 
-## 1. Project Overview & JTP Co. Japan Alignment
+## Live Demo
 
-This engineering platform is specifically engineered to target the **JTP Co. System Engineer position in Japan (₹24 LPA)**. Rather than a generic full-stack dashboard or simple CRUD web app, this system directly demonstrates practical competence across JTP's core pillars: **AI-assisted operations, enterprise networking, Linux systems engineering, cybersecurity integration, and operational data engineering**.
+[Open the deployed dashboard](https://frontend-phi-sand-16.vercel.app)
 
-### Competency Demonstration Matrix for JTP Japan
+---
 
-| JTP Technical Pillar | Architectural Implementation in this Project |
+## 1. Project Overview
+
+This engineering platform demonstrates practical capabilities across **AI-assisted operations, enterprise networking, Linux systems engineering, cybersecurity integration, and operational data engineering**.
+
+### Engineering Capability Matrix
+
+| Engineering Capability | Architectural Implementation in this Project |
 | :--- | :--- |
 | **Networking & Systems Integration** | Low-level TCP/IP socket connection probing, DNS resolution validation, port availability testing, round-trip latency measurement, packet loss simulation, and multi-tier network segmentation across application and telemetry Docker networks. |
 | **Cybersecurity & Hardening** | Linux kernel sysctl hardening (TCP SYN flood protection), UFW firewall default-deny ingress policy, automated Fail2ban intrusion prevention jail, JWT authentication with Role-Based Access Control (RBAC: Admin, Engineer, Analyst, Operator), and brute-force IP throttling with security audit logs. |
@@ -197,5 +202,5 @@ tests/test_platform.py::test_operational_analytics PASSED                [100%]
 
 ## 8. Author & Portfolio Context
 
-Built specifically for the **JTP Co. System Engineer (Japan ₹24 LPA)** evaluation by **Shreyash Mistry** (`shrez7550-stack`).
-Demonstrating real-world infrastructure systems integration, network engineering, automated incident response, and cybersecurity.
+Developed by **Shreyash Mistry** (`shrez7550-stack`).
+Demonstrates infrastructure systems integration, network engineering, automated incident response, and cybersecurity.
