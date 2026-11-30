@@ -1,0 +1,29 @@
+groups:
+  - name: enterprise_infrastructure_alerts
+    rules:
+      - alert: ServiceDown
+        expr: up == 0
+        for: 15s
+        labels:
+          severity: critical
+        annotations:
+          summary: "Service {{ $labels.instance }} is unreachable"
+          description: "Service has been down for more than 15 seconds."
+
+      - alert: HighCPUUsage
+        expr: system_cpu_usage_percent > 85
+        for: 30s
+        labels:
+          severity: high
+        annotations:
+          summary: "Host CPU utilization exceeded 85%"
+          description: "Sustained high compute saturation detected."
+
+      - alert: HighMemoryUsage
+        expr: system_memory_usage_percent > 90
+        for: 30s
+        labels:
+          severity: critical
+        annotations:
+          summary: "Host memory exhaustion warning"
+          description: "RAM utilization above 90%, OOM risk."

@@ -1,0 +1,91 @@
+---
+- name: Enterprise Infrastructure Provisioning & Hardening Playbook
+  hosts: all
+  become: true
+  tasks:
+    - name: Update apt cache and install baseline system packages
+      apt:
+        update_cache: yes
+        name:
+          - curl
+          - wget
+          - git
+          - ufw
+          - fail2ban
+          - htop
+          - iotop
+          - net-tools
+          - ca-certificates
+        state: present
+
+    - name: Apply Linux kernel sysctl hardening (TCP SYN flood protection)
+      sysctl:
+        name: "{{ item.name }}"
+        value: "{{ item.value }}"
+        state: present
+        reload: yes
+      loop:
+        - { name: 'net.ipv4.tcp_syncookies', value: '1' }
+        - { name: 'net.ipv4.conf.all.rp_filter', value: '1' }
+        - { name: 'net.ipv4.conf.default.rp_filter', value: '1' }
+        - { name: 'net.ipv4.icmp_echo_ignore_broadcasts', value: '1' }
+
+    - name: Configure UFW default policies
+      ufw:
+        direction: "{{ item.direction }}"
+        policy: "{{ item.policy }}"
+      loop:
+        - { direction: 'incoming', policy: 'deny' }
+        - { direction: 'outgoing', policy: 'allow' }
+
+    - name: Allow SSH port 22
+      ufw:
+        rule: allow
+        port: '22'
+        proto: tcp
+
+    - name: Allow HTTP and HTTPS on Edge Proxies
+      ufw:
+        rule: allow
+        port: "{{ item }}"
+        proto: tcp
+      loop:
+        - '80'
+        - '443'
+      when: inventory_hostname in groups['edge_proxies']
+
+    - name: Allow App ports 8000-8002 from internal subnet
+      ufw:
+        rule: allow
+        src: '10.0.0.0/16'
+        port: "{{ item }}"
+        proto: tcp
+      loop:
+        - '8000'
+        - '8001'
+        - '8002'
+
+    - name: Enable UFW firewall
+      ufw:
+        state: enabled
+
+    - name: Configure Fail2ban jail for SSH & HTTP
+      copy:
+        dest: /etc/fail2ban/jail.local
+        content: |
+          [DEFAULT]
+          bantime = 3600
+          findtime = 600
+          maxretry = 5
+
+          [sshd]
+          enabled = true
+          port = ssh
+          filter = sshd
+          logpath = /var/log/auth.log
+
+    - name: Ensure Fail2ban is enabled and running
+      service:
+        name: fail2ban
+        state: started
+        enabled: yes

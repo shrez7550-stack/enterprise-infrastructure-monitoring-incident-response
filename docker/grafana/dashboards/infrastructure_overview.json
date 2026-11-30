@@ -1,0 +1,61 @@
+{
+  "annotations": { "list": [] },
+  "editable": true,
+  "fiscalYearStartMonth": 0,
+  "graphTooltip": 0,
+  "id": 1,
+  "links": [],
+  "liveNow": true,
+  "panels": [
+    {
+      "collapsed": false,
+      "gridPos": { "h": 6, "w": 8, "x": 0, "y": 0 },
+      "id": 1,
+      "title": "FastAPI Health & Availability",
+      "type": "stat",
+      "targets": [
+        { "expr": "up{job=\"fastapi-backend\"}", "refId": "A" }
+      ]
+    },
+    {
+      "collapsed": false,
+      "gridPos": { "h": 6, "w": 8, "x": 8, "y": 0 },
+      "id": 2,
+      "title": "System CPU Utilization (%)",
+      "type": "gauge",
+      "targets": [
+        { "expr": "system_cpu_usage_percent", "refId": "A" }
+      ]
+    },
+    {
+      "collapsed": false,
+      "gridPos": { "h": 6, "w": 8, "x": 16, "y": 0 },
+      "id": 3,
+      "title": "System Memory Utilization (%)",
+      "type": "gauge",
+      "targets": [
+        { "expr": "system_memory_usage_percent", "refId": "A" }
+      ]
+    },
+    {
+      "collapsed": false,
+      "gridPos": { "h": 8, "w": 24, "x": 0, "y": 6 },
+      "id": 4,
+      "title": "HTTP Request Throughput & Traffic",
+      "type": "timeseries",
+      "targets": [
+        { "expr": "rate(http_requests_total[1m])", "refId": "A" }
+      ]
+    }
+  ],
+  "refresh": "5s",
+  "schemaVersion": 38,
+  "style": "dark",
+  "tags": ["infrastructure", "production", "monitoring"],
+  "time": { "from": "now-15m", "to": "now" },
+  "timepicker": {},
+  "timezone": "browser",
+  "title": "Enterprise Infrastructure Overview",
+  "uid": "infra-overview-01",
+  "version": 1
+}

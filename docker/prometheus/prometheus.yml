@@ -1,0 +1,24 @@
+global:
+  scrape_interval: 5s
+  evaluation_interval: 5s
+
+rule_files:
+  - "alert_rules.yml"
+
+scrape_configs:
+  - job_name: "fastapi-backend"
+    metrics_path: "/api/v1/monitoring/metrics"
+    static_configs:
+      - targets: ["fastapi-backend:8000"]
+
+  - job_name: "prometheus"
+    static_configs:
+      - targets: ["localhost:9090"]
+
+  - job_name: "app-server-01"
+    static_configs:
+      - targets: ["app-server-01:8001"]
+
+  - job_name: "app-server-02"
+    static_configs:
+      - targets: ["app-server-02:8002"]
