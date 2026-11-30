@@ -41,7 +41,7 @@ export default function EnterpriseOperationsDashboard() {
       severity: "low",
       status: "resolved",
       affected_service: "all-nodes",
-      description: "Initial cluster provisioning check passed across Tokyo region VPC.",
+      description: "Initial cluster provisioning check passed across the configured AWS region.",
       root_cause: "System baseline initialization.",
       recovery_log: "Verification completed in 1.4s.",
       created_at: new Date().toISOString()
@@ -231,7 +231,7 @@ export default function EnterpriseOperationsDashboard() {
                 Enterprise Infrastructure Platform
               </span>
             </h1>
-            <p className="text-xs text-slate-400">AWS ap-northeast-1 (Tokyo) • Linux Kernel Hardened • Zero-Cost Autonomous SRE</p>
+            <p className="text-xs text-slate-400">AWS ap-northeast-1 • Linux Kernel Hardened • Zero-Cost Autonomous SRE</p>
           </div>
         </div>
 
@@ -324,7 +324,7 @@ export default function EnterpriseOperationsDashboard() {
                   <Server className="w-4 h-4 text-cyan-400" />
                   Cluster Compute & Infrastructure Inventory
                 </h3>
-                <span className="text-xs text-slate-400">VPC: 10.0.0.0/16 (Tokyo)</span>
+                <span className="text-xs text-slate-400">VPC: 10.0.0.0/16</span>
               </div>
 
               <div className="divide-y divide-slate-800">
