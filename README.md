@@ -1,16 +1,10 @@
 # Enterprise Infrastructure Integration, Monitoring & Automated Incident Response System
 
-[![AWS Region](https://img.shields.io/badge/AWS%20Region-ap--northeast--1%20(Tokyo)-ff9900.svg?style=for-the-badge&logo=amazon-aws)](https://aws.amazon.com/)
+[![AWS Region](https://img.shields.io/badge/AWS%20Region-ap--northeast--1-ff9900.svg?style=for-the-badge&logo=amazon-aws)](https://aws.amazon.com/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.110+-009688.svg?style=for-the-badge&logo=fastapi)](https://fastapi.tiangolo.com/)
 [![Next.js](https://img.shields.io/badge/Next.js-14.2-black.svg?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![Docker](https://img.shields.io/badge/Docker%20Compose-Orchestrated-2496ED.svg?style=for-the-badge&logo=docker)](https://www.docker.com/)
 [![Tests](https://img.shields.io/badge/Automated%20Tests-10%2F10%20Passing-brightgreen.svg?style=for-the-badge&logo=pytest)](https://pytest.org/)
-
----
-
-## Live Demo
-
-[Open the deployed dashboard](https://frontend-phi-sand-16.vercel.app)
 
 ---
 
@@ -32,7 +26,7 @@ This engineering platform demonstrates practical capabilities across **AI-assist
 | **Cybersecurity & Hardening** | Linux kernel sysctl hardening (TCP SYN flood protection), UFW firewall default-deny ingress policy, automated Fail2ban intrusion prevention jail, JWT authentication with Role-Based Access Control (RBAC: Admin, Engineer, Analyst, Operator), and brute-force IP throttling with security audit logs. |
 | **Automated Incident Response** | End-to-end SRE incident lifecycle: **Detection → Alert Generation → Classification → Diagnosis → Remediation → Verification → Resolution → Documentation**. Safe, allowlisted automated recovery workflows for container crashes, database outages, CPU saturation, network partitions, and brute-force attacks. |
 | **AI & Intelligent Analysis** | Zero-cost, 100% offline deterministic heuristic NLP diagnostic engine that parses error logs and stack traces, extracts error patterns, scores confidence, calculates severity, isolates root cause, and generates actionable remediation steps without external paid API dependencies. |
-| **Cloud Infrastructure as Code** | Production-ready, modular **Terraform** configuration for AWS VPC, public/private subnets, Internet Gateways, Route Tables, Security Groups, and EC2 instances pinned to **AWS Tokyo (`ap-northeast-1`)**. Reusable **Ansible** playbooks for server hardening and service provisioning. |
+| **Cloud Infrastructure as Code** | Production-ready, modular **Terraform** configuration for AWS VPC, public/private subnets, Internet Gateways, Route Tables, Security Groups, and EC2 instances pinned to **AWS (`ap-northeast-1`)**. Reusable **Ansible** playbooks for server hardening and service provisioning. |
 | **Observability & Data Engineering** | Prometheus metrics collection, Grafana pre-provisioned dashboards, Loki log aggregation, Alertmanager thresholds, and Python-based operational analytics calculating **MTTD (4.2s)**, **MTTR (18.5s)**, and system uptime availability (99.95%). |
 
 ---
@@ -114,7 +108,7 @@ The platform includes a dedicated **Controlled Failure Injection Console** desig
 
 * **Backend & Systems:** Python 3.11+, FastAPI, SQLAlchemy, Pydantic V2, psutil, httpx, Pytest.
 * **Container Orchestration:** Docker, Docker Compose, Colima.
-* **Infrastructure as Code:** Terraform (AWS Tokyo `ap-northeast-1`), Ansible (Linux Hardening, UFW, Fail2ban).
+* **Infrastructure as Code:** Terraform (AWS `ap-northeast-1`), Ansible (Linux Hardening, UFW, Fail2ban).
 * **Monitoring & Observability:** Prometheus, Grafana (provisioned dashboards), Loki, Alertmanager.
 * **Cybersecurity:** Linux UFW Firewall, Fail2ban, JWT Authentication, Role-Based Access Control (RBAC), Security Auditing.
 * **AI Diagnostics:** Offline Heuristic Decision Tree & NLP Error Pattern Matcher (100% Free & Zero-Cost).
@@ -190,7 +184,7 @@ tests/test_platform.py::test_operational_analytics PASSED                [100%]
 
 ## 7. Cloud Infrastructure as Code (Terraform & Ansible)
 
-* **Terraform AWS Tokyo (`ap-northeast-1`):**
+* **Terraform AWS (`ap-northeast-1`):**
   ```bash
   cd terraform
   terraform fmt -check
