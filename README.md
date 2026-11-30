@@ -14,6 +14,12 @@
 
 ---
 
+## Live Demo
+
+[Open the deployed dashboard](https://frontend-phi-sand-16.vercel.app)
+
+---
+
 ## 1. Project Overview
 
 This engineering platform demonstrates practical capabilities across **AI-assisted operations, enterprise networking, Linux systems engineering, cybersecurity integration, and operational data engineering**.
