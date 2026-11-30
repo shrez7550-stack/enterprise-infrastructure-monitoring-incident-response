@@ -6,7 +6,7 @@ cd "$DIR"
 
 echo "================================================================="
 echo "  Enterprise Infrastructure Integration & Incident Response Platform"
-echo "  Target: JTP Co. System Engineer (Japan)"
+echo "  Infrastructure Monitoring & Incident Response"
 echo "================================================================="
 echo ""
 
