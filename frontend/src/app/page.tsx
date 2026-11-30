@@ -228,7 +228,7 @@ export default function EnterpriseOperationsDashboard() {
             <h1 className="font-semibold text-base tracking-wide text-white flex items-center gap-2">
               Enterprise Infra & Incident Response Platform
               <span className="text-xs px-2 py-0.5 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-300 font-mono">
-                JTP Co. Japan (₹24 LPA)
+                Enterprise Infrastructure Platform
               </span>
             </h1>
             <p className="text-xs text-slate-400">AWS ap-northeast-1 (Tokyo) • Linux Kernel Hardened • Zero-Cost Autonomous SRE</p>
@@ -633,7 +633,7 @@ export default function EnterpriseOperationsDashboard() {
             <div className="p-5 rounded-xl border border-slate-800 bg-slate-900/60 space-y-4">
               <h3 className="font-semibold text-white flex items-center gap-2">
                 <Flame className="w-5 h-5 text-rose-400" />
-                Controlled Failure Injection Console (5 Required JTP Scenarios)
+                Controlled Failure Injection Console (5 Scenarios)
               </h3>
               <p className="text-xs text-slate-400">
                 Trigger real controlled failures across the simulated infrastructure to demonstrate detection, alert generation, AI diagnosis, and allowlisted auto-recovery.
