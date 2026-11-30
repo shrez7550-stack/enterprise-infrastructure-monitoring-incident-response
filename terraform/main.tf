@@ -12,10 +12,10 @@ provider "aws" {
   region = var.aws_region
   default_tags {
     tags = {
-      Project     = "JTP-Enterprise-Infrastructure-Platform"
+      Project     = "Enterprise-Infrastructure-Platform"
       Environment = var.environment
       ManagedBy   = "Terraform"
-      Region      = "Tokyo-Japan"
+      Region      = var.aws_region
     }
   }
 }
