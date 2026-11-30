@@ -1,5 +1,5 @@
 variable "aws_region" {
-  description = "AWS Tokyo Region targeting JTP Japan Infrastructure"
+  description = "AWS region used to provision infrastructure resources"
   type        = string
   default     = "ap-northeast-1"
 }
@@ -29,7 +29,7 @@ variable "instance_type" {
 }
 
 variable "ami_id" {
-  description = "Ubuntu 24.04 LTS AMI ID for ap-northeast-1"
+  description = "Ubuntu 24.04 LTS AMI ID compatible with the configured AWS region"
   type        = string
   default     = "ami-0d52744d6551d851e"
 }
