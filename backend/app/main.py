@@ -79,7 +79,7 @@ init_db_seed()
 app = FastAPI(
     title=settings.PROJECT_NAME,
     version="1.0.0",
-    description="Enterprise Infrastructure Integration, Monitoring & Automated Incident Response System (JTP System Engineer Portfolio)",
+    description="Enterprise Infrastructure Integration, Monitoring & Automated Incident Response System",
     lifespan=lifespan
 )
 
